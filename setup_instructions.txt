@@ -1,0 +1,41 @@
+HOUSE PRICE PREDICTION - QUICK START GUIDE
+==========================================
+
+📦 STEP 1: Install Dependencies
+----------------------------------
+Open PowerShell and run:
+pip install -r requirements.txt
+
+
+🚀 STEP 2: Run the Application
+----------------------------------
+In PowerShell, run:
+streamlit run app.py
+
+The app will automatically open in your browser at http://localhost:8501
+
+
+🎯 STEP 3: Use the Application
+----------------------------------
+1. Wait for the model to auto-train (first run only)
+2. Enter property details in the form
+3. Click "Predict Price" to see the estimate
+4. Explore the feature importance and analytics tabs
+
+
+📊 Features Available:
+- Interactive price prediction
+- Model performance analytics
+- Beautiful data visualizations
+- Feature importance analysis
+- Download sample datasets
+
+
+🎨 Tips:
+- The app auto-generates realistic sample data
+- You can train multiple models and compare them
+- All visualizations are interactive (zoom, pan, etc.)
+- Models are automatically saved for future use
+
+Enjoy! 🏠💰
+
